@@ -2,10 +2,10 @@
 
 ##  Функции:
 
-###`load_known_data()`
+### `load_known_data()`
 Загружает данные из SQLite-базы через `face_db_manager.get_all_faces()` и преобразует BLOB-эмбеддинги обратно в массивы NumPy.
 
-###`add_new_face(frame, name)`
+### `add_new_face(frame, name)`
 Сохраняет фото и эмбеддинг нового лица в БД:
 1. Конвертирует кадр в формат PIL.
 2. Сохраняет его как JPEG в памяти.
